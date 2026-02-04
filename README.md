@@ -35,4 +35,4 @@ Here are some highlights from the project:
 - Problem Solving under pressure..
 
 ## References / Links
-- Team App (maintained by teammates): [Live App](https://segregation-of-waste-nr8qspjyr-spoorthy-vaddepallys-projects.vercel.app/)
+- Team App (maintained by other teammate): [Live App](https://segregation-of-waste-nr8qspjyr-spoorthy-vaddepallys-projects.vercel.app/)
