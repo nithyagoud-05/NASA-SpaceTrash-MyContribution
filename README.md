@@ -1,8 +1,8 @@
 # NASA Space Apps Challenge – Space Trash Hack
 
 ## About the Project
-I had the chance to be part of a 5-member team for the NASA Space Apps Challenge.  
-Our challenge was to tackle **space debris classification and management** — basically figuring out ways to track and classify debris like plastic and metal floating in space.  
+I had the chance to be part of a 5-member team for the NASA Space Apps Challenge'25.  
+Our challenge was to tackle the Mars inorganic waste problem — basically figuring out ways to track and classify plastics, textiles, and metals, **while ensuring efficient recycling and proper downstream processing**.
 
 I focused on the parts of the project where I could make the most impact: planning the workflow, testing ML outputs, and making sure the app interface made sense for users.  
 
